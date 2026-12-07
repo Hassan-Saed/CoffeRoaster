@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffee roasters</title>
+    <!-- tailwind script -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google Fonts: barlow -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts : Fraunces -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style type="text/tailwindcss">
+      /* variables */
+      @theme {
+        --font-nav: "Barlow";
+        --font-hero: "Fraunces";
+        --font-weight-sF: bold;
+        --text-sizeF: 12px;
+        --tracking-nav: 0.92px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- header -->
+    <header
+      class="container max-w-7xl flex justify-between items-center mx-auto px-6"
+    >
+      <!-- logo -->
+      <div class="logo px-6 py-4 ml-[]">
+        <img
+          src="assets/images/Logo.png"
+          alt="Logo for coffee roasters"
+          class="w-full"
+        />
+      </div>
+      <!-- nav -->
+      <nav
+        class="flex gap-8.25 tracking-nav font-sF text-sizeF font-nav font-[12px] text-[#83888F]"
+      >
+        <a href="#">HOME</a>
+        <a href="#">ABOUT US</a>
+        <a href="#" class="uppercase">Create your plan</a>
+      </nav>
+    </header>
+    <main>
+      <!-- Hero (landing) section -->
+      <section class="container max-w-7xl mx-auto px-6">
+        <div
+          class="w-full h-146 rounded-[10px] bg-[url('./assets/images/Bitmap.png')] bg-cover bg-center bg-no-repeat flex items-center px-20"
+        >
+          <div class="max-w-123.25 flex flex-col items-start">
+            <h1
+              class="font-hero font-black text-[72px] leading-none tracking-[0px] text-[#FEFCF7] mb-8"
+            >
+              Great coffee made simple.
+            </h1>
+
+            <p
+              class="font-nav font-normal text-[16px] leading-[1.6] text-[#FEFCF7]/80 mb-14"
+            >
+              Start your mornings with the world’s best coffees. Try our
+              expertly curated artisan coffees from our best roasters delivered
+              directly to your door, at your schedule.
+            </p>
+
+            <a
+              href="#"
+              class="font-hero font-black text-[18px] leading-6.25 text-[#FEFCF7]  bg-teal-600 transition-colors px-8 py-4 rounded-[6px]"
+            >
+              Create your plan
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer></footer>
+  </body>
+</html>
