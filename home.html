@@ -27,14 +27,21 @@
         --font-hero: "Fraunces";
         --font-weight-sF: bold;
         --text-sizeF: 12px;
+        --text-btn: 18px;
+        --text-step-title: 32px;
         --text-title: 40px;
-        --tracking-nav: 0.92px;
         --text-collection: 182px;
+        --tracking-nav: 0.92px;
         --color-cream: #fefcf7;
         --color-dark-slate: #2c343e;
         --color-brand-teal: #0e8784;
         --color-dark-grey-blue: #333d4b;
         --color-grey-text: #83888f;
+        --color-pale-orange: #fdd6ba;
+      }
+
+      .hero-bg {
+        background-image: url("./assets/images/Bitmap.png");
       }
 
       .why-choose-bg {
@@ -42,7 +49,7 @@
       }
     </style>
   </head>
-  <body>
+  <body class="bg-cream">
     <!-- header -->
     <header
       class="container max-w-317.5 flex justify-between items-center mx-auto px-6 py-11"
@@ -58,30 +65,32 @@
 
       <!-- nav -->
       <nav
-        class="flex items-center gap-x-8.25 font-nav font-sF text-sizeF tracking-nav uppercase text-[#83888F]"
+        class="flex items-center gap-x-8.25 font-nav font-sF text-sizeF tracking-nav uppercase text-grey-text"
       >
-        <a href="#" class="hover:text-[#333D4B] transition-colors">HOME</a>
-        <a href="#" class="hover:text-[#333D4B] transition-colors">ABOUT US</a>
-        <a href="#" class="hover:text-[#333D4B] transition-colors"
+        <a href="#" class="hover:text-dark-grey-blue transition-colors">HOME</a>
+        <a href="#" class="hover:text-dark-grey-blue transition-colors"
+          >ABOUT US</a
+        >
+        <a href="#" class="hover:text-dark-grey-blue transition-colors"
           >Create your plan</a
         >
       </nav>
     </header>
     <main>
       <!-- Hero (landing) section -->
-      <section class="container max-w-317.5 h-146 mx-auto px-6">
+      <section class="container max-w-317.5 mx-auto px-6 mb-35">
         <div
-          class="w-full h-146 rounded-[10px] bg-[url('./assets/images/Bitmap.png')] bg-cover bg-center bg-no-repeat flex items-center px-20"
+          class="w-full h-146 rounded-xl hero-bg bg-cover bg-center bg-no-repeat flex items-center px-6 md:px-14 lg:px-20"
         >
           <div class="max-w-123.25 flex flex-col items-start">
             <h1
-              class="font-hero font-black text-7xl leading-none text-[#FEFCF7] mb-8"
+              class="font-hero font-black text-4xl sm:text-6xl lg:text-7xl leading-none text-cream mb-8"
             >
               Great coffee made simple.
             </h1>
 
             <p
-              class="font-nav font-normal text-base leading-[1.6] text-[#FEFCF7]/80 mb-14"
+              class="font-nav font-normal text-base leading-relaxed text-cream/80 mb-14"
             >
               Start your mornings with the world’s best coffees. Try our
               expertly curated artisan coffees from our best roasters delivered
@@ -90,7 +99,7 @@
 
             <a
               href="#"
-              class="font-hero font-black text-[18px] leading-6.25 text-[#FEFCF7] bg-teal-600 transition-colors px-8 py-4 rounded-md"
+              class="font-hero font-black text-btn leading-6.25 text-cream bg-brand-teal hover:opacity-90 transition-opacity px-8 py-4 rounded-md"
             >
               Create your plan
             </a>
@@ -98,8 +107,9 @@
         </div>
       </section>
       <!-- End Hero Section -->
+
       <!-- Why choose us section -->
-      <section class="container max-w-7xl mx-auto px-6 py-35">
+      <section class="container max-w-317.5 mx-auto px-6 mb-35">
         <!-- Dark background container -->
         <div
           class="rounded-xl bg-dark-slate why-choose-bg bg-cover bg-center bg-no-repeat pt-24 pb-56 px-6 md:px-14 lg:px-20 text-center"
@@ -193,8 +203,9 @@
         </div>
       </section>
       <!-- End Why Choose Section -->
+
       <!-- Our Collection Section -->
-      <section class="container max-w-277.5 mx-auto px-6 pt-40 mb-36">
+      <section class="container max-w-277.5 mx-auto px-6 mb-35">
         <!-- Faded Background Title -->
         <h2
           class="font-hero font-black text-4xl sm:text-7xl lg:text-collection leading-none tracking-normal text-center lowercase whitespace-nowrap bg-linear-to-b from-grey-text/80 to-transparent bg-clip-text text-transparent select-none"
@@ -296,7 +307,182 @@
         </div>
       </section>
       <!-- End Our Collection -->
+
+      <!-- How it works section -->
+      <section class="container max-w-277.5 mx-auto px-6 mb-35">
+        <!-- Section Heading -->
+        <h2
+          class="font-hero font-black text-2xl leading-8 text-grey-text text-center md:text-left mb-20"
+        >
+          How it works
+        </h2>
+
+        <!-- Steps Timeline + Grid -->
+        <div class="relative mb-16">
+          <!-- Horizontal Connecting Line (Desktop/Tablet) -->
+          <div
+            class="hidden lg:block absolute top-3.75 left-3.75 w-190.5 h-0.5 bg-pale-orange"
+          ></div>
+
+          <!-- 3 Steps Grid -->
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-y-14 lg:gap-x-23.75">
+            <!-- Step 01 -->
+            <div
+              class="relative flex flex-col items-center md:items-start text-center md:text-left"
+            >
+              <!-- Circle -->
+              <span
+                class="hidden lg:block w-7.75 h-7.75 rounded-full bg-cream border-2 border-brand-teal mb-16 relative z-10"
+              ></span>
+              <span
+                class="font-hero font-black text-7xl leading-none text-pale-orange mb-9"
+              >
+                01
+              </span>
+              <h3
+                class="font-hero font-black text-step-title leading-9 text-dark-grey-blue mb-10 max-w-60"
+              >
+                Pick your coffee
+              </h3>
+              <p
+                class="font-nav font-normal text-base leading-relaxed text-dark-grey-blue"
+              >
+                Select from our evolving range of artisan coffees. Our beans are
+                ethically sourced and we pay fair prices for them. There are new
+                coffees in all profiles every month for you to try out.
+              </p>
+            </div>
+
+            <!-- Step 02 -->
+            <div
+              class="relative flex flex-col items-center md:items-start text-center md:text-left"
+            >
+              <!-- Circle -->
+              <span
+                class="hidden lg:block w-7.75 h-7.75 rounded-full bg-cream border-2 border-brand-teal mb-16 relative z-10"
+              ></span>
+              <span
+                class="font-hero font-black text-7xl leading-none text-pale-orange mb-9"
+              >
+                02
+              </span>
+              <h3
+                class="font-hero font-black text-step-title leading-9 text-dark-grey-blue mb-10 max-w-60"
+              >
+                Choose the frequency
+              </h3>
+              <p
+                class="font-nav font-normal text-base leading-relaxed text-dark-grey-blue"
+              >
+                Customize your order frequency, quantity, even your roast style
+                and grind type. Pause, skip or cancel your subscription with no
+                commitment through our online portal.
+              </p>
+            </div>
+
+            <!-- Step 03 -->
+            <div
+              class="relative flex flex-col items-center md:items-start text-center md:text-left"
+            >
+              <!-- Circle -->
+              <span
+                class="hidden lg:block w-7.75 h-7.75 rounded-full bg-cream border-2 border-brand-teal mb-16 relative z-10"
+              ></span>
+              <span
+                class="font-hero font-black text-7xl leading-none text-pale-orange mb-9"
+              >
+                03
+              </span>
+              <h3
+                class="font-hero font-black text-step-title leading-9 text-dark-grey-blue mb-10 max-w-60"
+              >
+                Receive and enjoy!
+              </h3>
+              <p
+                class="font-nav font-normal text-base leading-relaxed text-dark-grey-blue"
+              >
+                We ship your package within 48 hours, freshly roasted. Sit back
+                and enjoy award-winning world-class coffees curated to provide a
+                distinct tasting experience.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA Button -->
+        <div class="flex justify-center md:justify-start">
+          <a
+            href="#"
+            class="font-hero font-black text-btn leading-6.25 text-cream bg-brand-teal hover:opacity-90 transition-opacity px-8 py-4 rounded-md"
+          >
+            Create your plan
+          </a>
+        </div>
+      </section>
+      <!-- End How it works section -->
     </main>
-    <footer></footer>
+    <!-- Footer -->
+    <footer class="container max-w-7xl mx-auto px-6 mb-8.75">
+      <div
+        class="bg-dark-grey-blue px-6 md:px-14 lg:px-25 py-10 flex flex-col lg:flex-row items-center justify-between gap-10 lg:gap-0"
+      >
+        <!-- Logo -->
+        <a href="#" class="logo w-59.25 block shrink-0">
+          <img
+            src="assets/images/Footer Logo.png"
+            alt="Logo for coffee roasters"
+            class="w-full h-auto block"
+          />
+        </a>
+
+        <!-- Nav Links -->
+        <nav
+          class="flex flex-col sm:flex-row items-center gap-y-6 sm:gap-x-8.25 font-nav font-sF text-sizeF tracking-nav uppercase text-grey-text"
+        >
+          <a href="#" class="hover:text-cream transition-colors">HOME</a>
+          <a href="#" class="hover:text-cream transition-colors">ABOUT US</a>
+          <a href="#" class="hover:text-cream transition-colors"
+            >Create your plan</a
+          >
+        </nav>
+
+        <!-- Social Media Icons -->
+        <div class="flex items-center gap-6 shrink-0">
+          <a
+            href="#"
+            aria-label="Facebook"
+            class="hover:opacity-80 transition-opacity"
+          >
+            <img
+              src="assets/images/face.png"
+              alt="Facebook icon"
+              class="w-6 h-6 object-contain"
+            />
+          </a>
+          <a
+            href="#"
+            aria-label="Twitter"
+            class="hover:opacity-80 transition-opacity"
+          >
+            <img
+              src="assets/images/twitter.png"
+              alt="Twitter icon"
+              class="w-6 h-5 object-contain"
+            />
+          </img>
+          <a
+            href="#"
+            aria-label="Instagram"
+            class="hover:opacity-80 transition-opacity"
+          >
+            <img
+              src="assets/images/Insta.png"
+              alt="Instagram icon"
+              class="w-6 h-6 object-contain"
+            />
+          </a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
