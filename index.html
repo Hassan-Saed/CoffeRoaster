@@ -25,6 +25,7 @@
     <!-- Theme Variables & Backgrounds -->
     <style type="text/tailwindcss">
       @theme {
+        /* Typography */
         --font-nav: "Barlow";
         --font-hero: "Fraunces";
         --font-weight-sF: bold;
@@ -33,14 +34,46 @@
         --text-step-title: 32px;
         --text-title: 40px;
         --text-collection: 182px;
+        --leading-btn: 25px;
         --tracking-nav: 0.92px;
+
+        /* Colors */
         --color-cream: #fefcf7;
         --color-dark-slate: #2c343e;
         --color-brand-teal: #0e8784;
         --color-brand-teal-light: #66d2cf;
-        --color-dark-grey-blue: #333D4B;
+        --color-dark-grey-blue: #333d4b;
         --color-grey-text: #83888f;
         --color-pale-orange: #fdd6ba;
+
+        /* Custom Containers (max-w-*) */
+        --container-site: 1318px;
+        --container-narrow: 1158px;
+        --container-footer: 1328px;
+        --container-hero-md: 420px;
+        --container-hero-lg: 493px;
+        --container-intro: 540px;
+        --container-steps: 1045px;
+
+        /* Custom Spacing & Sizing (w-*, h-*, p-*, m-*, gap-*, top-*, left-*) */
+        --spacing-logo: 237px;
+        --spacing-nav-gap: 33px;
+        --spacing-line-offset: 15px;
+        --spacing-section-sm: 100px;
+        --spacing-section-md: 120px;
+        --spacing-section-lg: 140px;
+        --spacing-hero-sm: 506px;
+        --spacing-hero-md: 500px;
+        --spacing-hero-lg: 584px;
+        --spacing-bag: 193px;
+        --spacing-card-gap: 30px;
+        --spacing-cards-x: 85px;
+        --spacing-icon-lg: 72px;
+        --spacing-circle: 31px;
+        --spacing-line-md: 485px;
+        --spacing-line-lg: 762px;
+        --spacing-step-y: 50px;
+        --spacing-step-x: 95px;
       }
 
       .hero-bg {
@@ -53,13 +86,13 @@
     </style>
   </head>
 
-  <body class="bg-cream">
+  <body class="bg-cream overflow-x-hidden">
     <!-- Header Section -->
     <header
-      class="container max-w-317.5 flex justify-between items-center mx-auto px-4 md:px-8 lg:px-6 py-8 md:py-10 lg:py-10"
+      class="w-full md:max-w-3xl lg:max-w-site flex justify-between items-center mx-auto px-4 md:px-8 lg:px-6 py-8 md:py-10 lg:py-10"
     >
       <!-- Logo -->
-      <a href="#" class="logo w-40 md:w-59.25 block">
+      <a href="#" class="logo w-40 md:w-logo block">
         <img
           src="assets/images/Logo.png"
           alt="Logo for coffee roasters"
@@ -69,7 +102,7 @@
 
       <!-- Navigation Links -->
       <nav
-        class="hidden md:flex items-center gap-x-8.25 font-nav font-sF text-sizeF tracking-nav uppercase text-grey-text"
+        class="hidden md:flex items-center gap-x-nav-gap font-nav font-sF text-sizeF tracking-nav uppercase text-grey-text"
       >
         <a href="#" class="hover:text-dark-grey-blue transition-colors">HOME</a>
         <a href="#" class="hover:text-dark-grey-blue transition-colors"
@@ -87,7 +120,7 @@
         class="md:hidden text-dark-grey-blue cursor-pointer"
       >
         <svg
-          class="w-4 h-3.75"
+          class="w-4 h-line-offset"
           viewBox="0 0 16 15"
           fill="currentColor"
           xmlns="http://www.w3.org/2000/svg"
@@ -100,20 +133,20 @@
     </header>
     <!-- End Header Section -->
 
-    <main>
+    <main class="flex flex-col">
       <!-- Hero Section -->
       <section
-        class="container max-w-317.5 mx-auto px-4 md:px-8 lg:px-6 mb-25 md:mb-30 lg:mb-35"
+        class="order-1 w-full md:max-w-3xl lg:max-w-site mx-auto px-4 md:px-8 lg:px-6 mb-section-sm md:mb-section-md lg:mb-section-lg"
       >
         <div
-          class="relative overflow-hidden w-full h-126.5 md:h-125 lg:h-146 rounded-xl hero-bg bg-cover bg-center bg-no-repeat flex items-center px-6 md:px-14 lg:px-20"
+          class="relative overflow-hidden w-full h-hero-sm md:h-hero-md lg:h-hero-lg rounded-xl hero-bg bg-cover bg-center bg-no-repeat flex items-center px-6 md:px-14 lg:px-20"
         >
           <!-- Mobile Overlay -->
           <div class="absolute inset-0 bg-black/60 md:bg-transparent"></div>
 
           <!-- Hero Content -->
           <div
-            class="relative z-10 max-w-105 lg:max-w-123.25 mx-auto md:mx-0 flex flex-col items-center md:items-start text-center md:text-left"
+            class="relative z-10 max-w-hero-md lg:max-w-hero-lg mx-auto md:mx-0 flex flex-col items-center md:items-start text-center md:text-left"
           >
             <h1
               class="font-hero font-black text-4xl md:text-5xl lg:text-7xl leading-none text-cream mb-6 lg:mb-8"
@@ -131,7 +164,7 @@
 
             <a
               href="#"
-              class="font-hero font-black text-btn leading-6.25 text-cream bg-brand-teal hover:bg-brand-teal-light transition-colors px-8 py-4 rounded-md"
+              class="font-hero font-black text-btn leading-btn text-cream bg-brand-teal hover:bg-brand-teal-light transition-colors px-8 py-4 rounded-md"
             >
               Create your plan
             </a>
@@ -142,25 +175,25 @@
 
       <!-- Our Collection Section -->
       <section
-        class="container max-w-277.5 mx-auto px-4 md:px-8 lg:px-6 mb-25 md:mb-30 lg:mb-35"
+        class="order-2 lg:order-3 w-full md:max-w-3xl lg:max-w-narrow mx-auto px-4 md:px-8 lg:px-6 mb-section-sm md:mb-section-md lg:mb-section-lg"
       >
         <!-- Collection Title -->
         <h2
-          class="font-hero font-black text-4xl sm:text-7xl md:text-8xl lg:text-collection leading-none tracking-normal text-center lowercase whitespace-nowrap bg-linear-to-b from-grey-text/80 to-transparent bg-clip-text text-transparent select-none"
+          class="font-hero font-black text-3xl sm:text-6xl md:text-8xl lg:text-collection leading-none tracking-normal text-center lowercase md:whitespace-nowrap bg-linear-to-b from-grey-text/80 to-transparent bg-clip-text text-transparent select-none"
         >
           our collection
         </h2>
 
         <!-- Collection Items -->
         <div
-          class="relative z-10 grid grid-cols-1 lg:grid-cols-4 gap-y-10 md:gap-y-8 lg:gap-7.5 mt-6 md:-mt-10 lg:-mt-24"
+          class="relative z-10 grid grid-cols-1 lg:grid-cols-4 gap-y-10 md:gap-y-8 lg:gap-card-gap mt-6 md:-mt-10 lg:-mt-24"
         >
           <!-- Gran Espresso -->
           <div
             class="flex flex-col md:flex-row lg:flex-col items-center md:gap-10 lg:gap-0 text-center md:text-left lg:text-center"
           >
             <div
-              class="w-full md:w-64 lg:w-full h-48.25 flex items-center justify-center mb-6 md:mb-0 lg:mb-12 shrink-0"
+              class="w-full md:w-64 lg:w-full h-bag flex items-center justify-center mb-6 md:mb-0 lg:mb-12 shrink-0"
             >
               <img
                 src="assets/images/Coffee01.png"
@@ -188,7 +221,7 @@
             class="flex flex-col md:flex-row lg:flex-col items-center md:gap-10 lg:gap-0 text-center md:text-left lg:text-center"
           >
             <div
-              class="w-full md:w-64 lg:w-full h-48.25 flex items-center justify-center mb-6 md:mb-0 lg:mb-12 shrink-0"
+              class="w-full md:w-64 lg:w-full h-bag flex items-center justify-center mb-6 md:mb-0 lg:mb-12 shrink-0"
             >
               <img
                 src="assets/images/Coffee02.png"
@@ -216,7 +249,7 @@
             class="flex flex-col md:flex-row lg:flex-col items-center md:gap-10 lg:gap-0 text-center md:text-left lg:text-center"
           >
             <div
-              class="w-full md:w-64 lg:w-full h-48.25 flex items-center justify-center mb-6 md:mb-0 lg:mb-12 shrink-0"
+              class="w-full md:w-64 lg:w-full h-bag flex items-center justify-center mb-6 md:mb-0 lg:mb-12 shrink-0"
             >
               <img
                 src="assets/images/Coffee03.png"
@@ -244,7 +277,7 @@
             class="flex flex-col md:flex-row lg:flex-col items-center md:gap-10 lg:gap-0 text-center md:text-left lg:text-center"
           >
             <div
-              class="w-full md:w-64 lg:w-full h-48.25 flex items-center justify-center mb-6 md:mb-0 lg:mb-12 shrink-0"
+              class="w-full md:w-64 lg:w-full h-bag flex items-center justify-center mb-6 md:mb-0 lg:mb-12 shrink-0"
             >
               <img
                 src="assets/images/Coffee04.png"
@@ -272,13 +305,13 @@
 
       <!-- Why Choose Us Section -->
       <section
-        class="container max-w-317.5 mx-auto px-4 md:px-8 lg:px-6 mb-25 md:mb-30 lg:mb-35"
+        class="order-3 lg:order-2 w-full md:max-w-3xl lg:max-w-site mx-auto px-4 md:px-8 lg:px-6 mb-section-sm md:mb-section-md lg:mb-section-lg"
       >
         <!-- Why Choose Us Header -->
         <div
           class="rounded-xl bg-dark-slate why-choose-bg bg-cover bg-center bg-no-repeat pt-16 md:pt-14 lg:pt-24 pb-64 md:pb-80 lg:pb-56 px-6 md:px-14 lg:px-20 text-center"
         >
-          <div class="max-w-135 mx-auto">
+          <div class="max-w-intro mx-auto">
             <h2
               class="font-hero font-black text-3xl md:text-title leading-tight text-cream mb-6"
             >
@@ -297,19 +330,19 @@
 
         <!-- Benefits Cards -->
         <div
-          class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-7.5 px-6 md:px-14 lg:px-21.25 -mt-52 md:-mt-64 lg:-mt-44"
+          class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-card-gap px-6 md:px-14 lg:px-cards-x -mt-52 md:-mt-64 lg:-mt-44"
         >
           <!-- Best Quality Card -->
           <div
-            class="bg-brand-teal rounded-lg py-7.5 md:py-10 lg:pt-18 lg:pb-12 px-6 md:px-12 flex flex-col md:flex-row lg:flex-col items-center md:gap-14 lg:gap-0 text-center md:text-left lg:text-center"
+            class="bg-brand-teal rounded-lg py-card-gap md:py-10 lg:pt-icon-lg lg:pb-12 px-6 md:px-12 flex flex-col md:flex-row lg:flex-col items-center md:gap-14 lg:gap-0 text-center md:text-left lg:text-center"
           >
             <div
-              class="h-18 flex items-center justify-center mb-6 md:mb-0 lg:mb-14 shrink-0"
+              class="h-icon-lg flex items-center justify-center mb-6 md:mb-0 lg:mb-14 shrink-0"
             >
               <img
                 src="assets/images/Shape.png"
                 alt="Best quality icon"
-                class="w-18 h-18 object-contain"
+                class="w-icon-lg h-icon-lg object-contain"
               />
             </div>
             <div>
@@ -329,15 +362,15 @@
 
           <!-- Exclusive Benefits Card -->
           <div
-            class="bg-brand-teal rounded-lg py-7.5 md:py-10 lg:pt-18 lg:pb-12 px-6 md:px-12 flex flex-col md:flex-row lg:flex-col items-center md:gap-14 lg:gap-0 text-center md:text-left lg:text-center"
+            class="bg-brand-teal rounded-lg py-card-gap md:py-10 lg:pt-icon-lg lg:pb-12 px-6 md:px-12 flex flex-col md:flex-row lg:flex-col items-center md:gap-14 lg:gap-0 text-center md:text-left lg:text-center"
           >
             <div
-              class="h-18 flex items-center justify-center mb-6 md:mb-0 lg:mb-14 shrink-0"
+              class="h-icon-lg flex items-center justify-center mb-6 md:mb-0 lg:mb-14 shrink-0"
             >
               <img
                 src="assets/images/gift.png"
                 alt="Exclusive benefits icon"
-                class="w-18 h-18 object-contain"
+                class="w-icon-lg h-icon-lg object-contain"
               />
             </div>
             <div>
@@ -357,15 +390,15 @@
 
           <!-- Free Shipping Card -->
           <div
-            class="bg-brand-teal rounded-lg py-7.5 md:py-10 lg:pt-18 lg:pb-12 px-6 md:px-12 flex flex-col md:flex-row lg:flex-col items-center md:gap-14 lg:gap-0 text-center md:text-left lg:text-center"
+            class="bg-brand-teal rounded-lg py-card-gap md:py-10 lg:pt-icon-lg lg:pb-12 px-6 md:px-12 flex flex-col md:flex-row lg:flex-col items-center md:gap-14 lg:gap-0 text-center md:text-left lg:text-center"
           >
             <div
-              class="h-18 flex items-center justify-center mb-6 md:mb-0 lg:mb-14 shrink-0"
+              class="h-icon-lg flex items-center justify-center mb-6 md:mb-0 lg:mb-14 shrink-0"
             >
               <img
                 src="assets/images/Combined Shape.png"
                 alt="Free shipping icon"
-                class="w-18 h-14 object-contain"
+                class="w-icon-lg h-14 object-contain"
               />
             </div>
             <div>
@@ -388,7 +421,7 @@
 
       <!-- How It Works Section -->
       <section
-        class="container max-w-277.5 mx-auto px-4 md:px-8 lg:px-6 mb-14 md:mb-16 lg:mb-20"
+        class="order-4 w-full md:max-w-3xl lg:max-w-narrow mx-auto px-4 md:px-8 lg:px-6 mb-14 md:mb-16 lg:mb-20"
       >
         <h2
           class="font-hero font-black text-2xl leading-8 text-grey-text text-center md:text-left mb-12 md:mb-14 lg:mb-20"
@@ -397,22 +430,22 @@
         </h2>
 
         <!-- Process Timeline -->
-        <div class="relative mb-12 lg:mb-16">
+        <div class="relative lg:max-w-steps mb-12 lg:mb-16">
           <!-- Timeline Line -->
           <div
-            class="hidden md:block absolute top-3.75 left-3.75 md:w-120 lg:w-190.5 h-0.5 bg-pale-orange"
+            class="hidden md:block absolute top-line-offset left-line-offset md:w-line-md lg:w-line-lg h-0.5 bg-pale-orange"
           ></div>
 
           <!-- Process Grid -->
           <div
-            class="grid grid-cols-1 md:grid-cols-3 gap-y-12.5 md:gap-x-6 lg:gap-x-23.75"
+            class="grid grid-cols-1 md:grid-cols-3 gap-y-step-y md:gap-x-6 lg:gap-x-step-x"
           >
             <!-- Pick Your Coffee -->
             <div
               class="relative flex flex-col items-center md:items-start text-center md:text-left"
             >
               <span
-                class="hidden md:block w-7.75 h-7.75 rounded-full bg-cream border-2 border-brand-teal mb-12 lg:mb-16 relative z-10"
+                class="hidden md:block w-circle h-circle rounded-full bg-cream border-2 border-brand-teal mb-12 lg:mb-16 relative z-10"
               ></span>
               <span
                 class="font-hero font-black text-7xl leading-none text-pale-orange mb-6 lg:mb-9"
@@ -438,7 +471,7 @@
               class="relative flex flex-col items-center md:items-start text-center md:text-left"
             >
               <span
-                class="hidden md:block w-7.75 h-7.75 rounded-full bg-cream border-2 border-brand-teal mb-12 lg:mb-16 relative z-10"
+                class="hidden md:block w-circle h-circle rounded-full bg-cream border-2 border-brand-teal mb-12 lg:mb-16 relative z-10"
               ></span>
               <span
                 class="font-hero font-black text-7xl leading-none text-pale-orange mb-6 lg:mb-9"
@@ -464,7 +497,7 @@
               class="relative flex flex-col items-center md:items-start text-center md:text-left"
             >
               <span
-                class="hidden md:block w-7.75 h-7.75 rounded-full bg-cream border-2 border-brand-teal mb-12 lg:mb-16 relative z-10"
+                class="hidden md:block w-circle h-circle rounded-full bg-cream border-2 border-brand-teal mb-12 lg:mb-16 relative z-10"
               ></span>
               <span
                 class="font-hero font-black text-7xl leading-none text-pale-orange mb-6 lg:mb-9"
@@ -491,7 +524,7 @@
         <div class="flex justify-center md:justify-start">
           <a
             href="#"
-            class="font-hero font-black text-btn leading-6.25 text-cream bg-brand-teal hover:bg-brand-teal-light transition-colors px-8 py-4 rounded-md"
+            class="font-hero font-black text-btn leading-btn text-cream bg-brand-teal hover:bg-brand-teal-light transition-colors px-8 py-4 rounded-md"
           >
             Create your plan
           </a>
@@ -502,13 +535,13 @@
 
     <!-- Footer Section -->
     <footer
-      class="container max-w-7xl mx-auto px-4 md:px-8 lg:px-6 pb-8 md:pb-12"
+      class="w-full md:max-w-3xl lg:max-w-footer mx-auto px-4 md:px-8 lg:px-6 pb-8 md:pb-12"
     >
       <div
-        class="bg-dark-grey-blue px-6 md:px-8 lg:px-25 py-12 md:py-10 lg:py-12 flex flex-col md:flex-row items-center justify-between gap-6 md:gap-0"
+        class="bg-dark-grey-blue px-6 md:px-8 lg:px-section-sm py-12 md:py-10 lg:py-12 flex flex-col md:flex-row items-center justify-between gap-6 md:gap-0"
       >
         <!-- Footer Logo -->
-        <a href="#" class="logo w-44 lg:w-59.25 block shrink-0">
+        <a href="#" class="logo w-44 lg:w-logo block shrink-0">
           <img
             src="assets/images/Footer Logo.png"
             alt="Logo for coffee roasters"
@@ -518,7 +551,7 @@
 
         <!-- Footer Navigation -->
         <nav
-          class="flex flex-row items-center gap-x-5 sm:gap-x-6 lg:gap-x-8.25 font-nav font-sF text-sizeF tracking-nav uppercase text-grey-text"
+          class="flex flex-row flex-wrap justify-center items-center gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-nav-gap font-nav font-sF text-sizeF tracking-nav uppercase text-grey-text"
         >
           <a href="#" class="hover:text-cream transition-colors">HOME</a>
           <a href="#" class="hover:text-cream transition-colors">ABOUT US</a>
@@ -529,37 +562,25 @@
 
         <!-- Social Icons -->
         <div class="flex items-center gap-6 shrink-0">
-          <a
-            href="#"
-            aria-label="Facebook"
-            class="hover:opacity-80 transition-opacity"
-          >
+          <a href="#" aria-label="Facebook">
             <img
               src="assets/images/face.png"
               alt="Facebook icon"
-              class="w-6 h-6 object-contain"
+              class="w-6 h-6 object-contain transition lg:hover:brightness-90 lg:hover:sepia lg:hover:saturate-200"
             />
           </a>
-          <a
-            href="#"
-            aria-label="Twitter"
-            class="hover:opacity-80 transition-opacity"
-          >
+          <a href="#" aria-label="Twitter">
             <img
               src="assets/images/twitter.png"
               alt="Twitter icon"
-              class="w-6 h-5 object-contain"
+              class="w-6 h-5 object-contain transition lg:hover:brightness-90 lg:hover:sepia lg:hover:saturate-200"
             />
           </a>
-          <a
-            href="#"
-            aria-label="Instagram"
-            class="hover:opacity-80 transition-opacity"
-          >
+          <a href="#" aria-label="Instagram">
             <img
               src="assets/images/Insta.png"
               alt="Instagram icon"
-              class="w-6 h-6 object-contain"
+              class="w-6 h-6 object-contain transition lg:hover:brightness-90 lg:hover:sepia lg:hover:saturate-200"
             />
           </a>
         </div>
