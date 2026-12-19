@@ -10,23 +10,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap"
       rel="stylesheet"
     />
   </head>
-  <body>
+  <body class="bg-cream overflow-x-hidden">
     <!-- Header Section -->
     <header
-      class="w-full md:max-w-3xl lg:max-w-site flex justify-between items-center mx-auto px-4 md:px-8 lg:px-6 py-8 md:py-10 lg:py-10"
+      class="w-full md:max-w-3xl lg:max-w-site flex justify-between items-center mx-auto px-4 md:px-8 lg:px-6 pt-8 pb-10 md:py-10"
     >
       <!-- Logo -->
-      <a href="#" class="logo w-40 md:w-logo block">
+      <a href="index.html" class="logo w-40 md:w-logo block">
         <img
           src="assets/images/Logo.png"
           alt="Logo for coffee roasters"
@@ -55,23 +49,19 @@
         aria-label="Open navigation menu"
         class="md:hidden text-dark-grey-blue cursor-pointer"
       >
-        <svg
-          class="w-4 h-line-offset"
-          viewBox="0 0 16 15"
-          fill="currentColor"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <rect width="16" height="3" rx="1.5" />
-          <rect y="6" width="16" height="3" rx="1.5" />
-          <rect y="12" width="16" height="3" rx="1.5" />
-        </svg>
+        <img
+          src="assets/images/BarsMobileNav.png"
+          alt="Menu"
+          class="w-4 h-auto block"
+        />
       </button>
     </header>
     <!-- End Header Section -->
+
     <main>
       <!-- About Us Hero Section -->
       <section
-        class="w-full md:max-w-3xl lg:max-w-footer mx-auto px-4 md:px-8 lg:px-6 mb-section-sm md:mb-section-md lg:mb-section-lg"
+        class="w-full md:max-w-3xl lg:max-w-footer mx-auto px-4 md:px-8 lg:px-6 mb-20 md:mb-24 lg:mb-35"
       >
         <div
           class="relative overflow-hidden w-full h-about-hero-sm lg:h-about-hero-lg rounded-xl flex items-center px-6 md:px-14 lg:px-20"
@@ -112,16 +102,17 @@
         </div>
       </section>
       <!-- End About Us Hero Section -->
+
       <!-- Our Commitment Section -->
       <section
-        class="w-full md:max-w-3xl lg:max-w-narrow mx-auto px-4 md:px-8 lg:px-6 mb-section-sm md:mb-section-md lg:mb-section-lg"
+        class="w-full md:max-w-3xl lg:max-w-narrow mx-auto px-4 md:px-8 lg:px-6 mb-20 md:mb-24 lg:mb-35"
       >
         <div
           class="flex flex-col md:flex-row items-center gap-12 md:gap-16 lg:gap-commitment-gap"
         >
           <!-- Commitment Image -->
           <div
-            class="w-full md:w-commitment-img-md-w lg:w-commitment-img-lg-w h-commitment-img-sm-h md:h-commitment-img-md-h lg:h-commitment-img-lg-h rounded-xl overflow-hidden shrink-0"
+            class="w-full md:w-commitment-img-md-w lg:w-commitment-img-lg-w h-commitment-img-sm-h md:h-commitment-img-lg-h rounded-xl overflow-hidden shrink-0"
           >
             <img
               src="assets/images/BarestaP.png"
@@ -158,12 +149,13 @@
         </div>
       </section>
       <!-- End Our Commitment Section -->
+
       <!-- Uncompromising Quality Section -->
       <section
-        class="w-full md:max-w-3xl lg:max-w-footer mx-auto px-4 md:px-8 lg:px-6 pt-20 md:pt-40 lg:pt-quality-overlap-lg mb-section-sm md:mb-section-md lg:mb-section-lg"
+        class="w-full md:max-w-3xl lg:max-w-footer mx-auto px-4 md:px-8 lg:px-6 pt-20 md:pt-40 lg:pt-quality-overlap-lg mb-20 md:mb-24 lg:mb-35"
       >
         <div
-          class="bg-dark-slate why-choose-bg bg-cover bg-center bg-no-repeat rounded-xl px-6 md:px-14 lg:px-cards-x pb-16 lg:pb-quality-overlap-lg lg:pt-quality-overlap-lg flex flex-col lg:flex-row lg:items-center lg:justify-between gap-16 lg:gap-20"
+          class="bg-dark-slate why-choose-bg bg-cover bg-center bg-no-repeat rounded-xl px-6 md:px-14 lg:px-cards-x pb-16 lg:pb-12 lg:pt-quality-overlap-lg flex flex-col lg:flex-row lg:items-center lg:justify-between gap-16 lg:gap-20"
         >
           <!-- Quality Image -->
           <div
@@ -172,7 +164,7 @@
             <img
               src="assets/images/EssperesoMilk.png"
               alt="Latte art cup on wooden table"
-              class="w-full h-full object-cover object-center scale-210 origin-bottom-left md:object-bottom md:scale-100 lg:object-center"
+              class="w-full h-full object-cover object-center scale-210 origin-bottom-left md:object-bottom md:scale-100 md:origin-center lg:object-center"
             />
           </div>
 
@@ -200,16 +192,120 @@
         </div>
       </section>
       <!-- End Uncompromising Quality Section -->
+
+      <!-- Our Headquarters Section -->
+      <section
+        class="w-full md:max-w-3xl lg:max-w-narrow mx-auto px-4 md:px-8 lg:px-6 mb-20 md:mb-24 lg:mb-35"
+      >
+        <div class="lg:max-w-steps">
+          <h2
+            class="font-hero font-black text-2xl leading-8 text-grey-text text-center md:text-left mb-16 md:mb-icon-lg"
+          >
+            Our headquarters
+          </h2>
+
+          <!-- Locations Grid -->
+          <div
+            class="grid grid-cols-1 md:grid-cols-3 gap-y-16 md:gap-x-6 lg:gap-x-step-x"
+          >
+            <!-- United Kingdom -->
+            <div
+              class="flex flex-col items-center md:items-start text-center md:text-left"
+            >
+              <div
+                class="h-12 flex items-center justify-center md:justify-start mb-12"
+              >
+                <img
+                  src="assets/images/UK Map.png"
+                  alt="United Kingdom map"
+                  class="h-full w-auto object-contain"
+                />
+              </div>
+              <h3
+                class="font-hero font-black text-2xl lg:text-step-title leading-9 text-dark-grey-blue mb-6"
+              >
+                United Kingdom
+              </h3>
+              <address
+                class="not-italic font-nav font-normal text-base leading-relaxed text-dark-grey-blue"
+              >
+                <p>68 Asfordby Rd</p>
+                <p>Alcaston</p>
+                <p>SY6 1YA</p>
+                <p>+44 1241 918425</p>
+              </address>
+            </div>
+
+            <!-- Canada -->
+            <div
+              class="flex flex-col items-center md:items-start text-center md:text-left"
+            >
+              <div
+                class="h-12 flex items-center justify-center md:justify-start mb-12"
+              >
+                <img
+                  src="assets/images/Canada Map.png"
+                  alt="Canada map"
+                  class="h-full w-auto object-contain"
+                />
+              </div>
+              <h3
+                class="font-hero font-black text-2xl lg:text-step-title leading-9 text-dark-grey-blue mb-6"
+              >
+                Canada
+              </h3>
+              <address
+                class="not-italic font-nav font-normal text-base leading-relaxed text-dark-grey-blue"
+              >
+                <p>1528 Eglinton Avenue</p>
+                <p>Toronto</p>
+                <p>Ontario M4P 1A6</p>
+                <p>+1 416 485 2997</p>
+              </address>
+            </div>
+
+            <!-- Australia -->
+            <div
+              class="flex flex-col items-center md:items-start text-center md:text-left"
+            >
+              <div
+                class="h-12 flex items-center justify-center md:justify-start mb-12"
+              >
+                <img
+                  src="assets/images/Australia Map.png"
+                  alt="Australia map"
+                  class="h-full w-auto object-contain"
+                />
+              </div>
+              <h3
+                class="font-hero font-black text-2xl lg:text-step-title leading-9 text-dark-grey-blue mb-6"
+              >
+                Australia
+              </h3>
+              <address
+                class="not-italic font-nav font-normal text-base leading-relaxed text-dark-grey-blue"
+              >
+                <p>36 Swanston Street</p>
+                <p>Kewell</p>
+                <p>Victoria</p>
+                <p>+61 4 9928 3629</p>
+              </address>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End Our Headquarters Section -->
     </main>
+
     <!-- Footer Section -->
     <footer
-      class="w-full md:max-w-3xl lg:max-w-footer mx-auto px-4 md:px-8 lg:px-6 pb-8 md:pb-12"
+      class="w-full md:max-w-3xl lg:max-w-footer mx-auto px-4 md:px-8 lg:px-6 pb-10 md:pb-12 lg:pb-10"
     >
       <div
         class="bg-dark-grey-blue px-6 md:px-8 lg:px-section-sm py-12 md:py-10 lg:py-12 flex flex-col md:flex-row items-center justify-between gap-6 md:gap-0"
       >
         <!-- Footer Logo -->
-        <a href="#" class="logo w-44 lg:w-logo block shrink-0">
+        <a href="index.html" class="logo w-44 lg:w-logo block shrink-0">
           <img
             src="assets/images/Footer Logo.png"
             alt="Logo for coffee roasters"
@@ -221,8 +317,12 @@
         <nav
           class="flex flex-row flex-wrap justify-center items-center gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-nav-gap font-nav font-sF text-sizeF tracking-nav uppercase text-grey-text"
         >
-          <a href="#" class="hover:text-cream transition-colors">HOME</a>
-          <a href="#" class="hover:text-cream transition-colors">ABOUT US</a>
+          <a href="index.html" class="hover:text-cream transition-colors"
+            >HOME</a
+          >
+          <a href="about.html" class="hover:text-cream transition-colors"
+            >ABOUT US</a
+          >
           <a href="#" class="hover:text-cream transition-colors"
             >Create your plan</a
           >
