@@ -61,6 +61,11 @@
   --spacing-commitment-img-md-h: 470px;
   --spacing-commitment-img-lg-w: 445px;
   --spacing-commitment-img-lg-h: 520px;
+  /* Uncompromising Quality */
+  --spacing-quality-img-sm: 156px;
+  --spacing-quality-img-md: 320px;
+  --spacing-quality-img-lg: 474px;
+  --spacing-quality-overlap-lg: 88px;
 }
 
 .hero-bg {
