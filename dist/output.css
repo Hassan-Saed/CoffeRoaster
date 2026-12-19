@@ -49,6 +49,9 @@
     --text-collection: 182px;
     --leading-btn: 25px;
     --tracking-nav: 0.92px;
+    --container-about-text: 445px;
+    --spacing-about-hero-sm: 400px;
+    --spacing-about-hero-lg: 450px;
     --color-cream: #fefcf7;
     --color-dark-slate: #2c343e;
     --color-brand-teal: #0e8784;
@@ -59,8 +62,6 @@
     --container-site: 1318px;
     --container-narrow: 1158px;
     --container-footer: 1328px;
-    --container-hero-md: 420px;
-    --container-hero-lg: 493px;
     --container-intro: 540px;
     --container-steps: 1045px;
     --spacing-logo: 237px;
@@ -313,6 +314,9 @@
   .h-14 {
     height: calc(var(--spacing) * 14);
   }
+  .h-about-hero-sm {
+    height: var(--spacing-about-hero-sm);
+  }
   .h-auto {
     height: auto;
   }
@@ -363,6 +367,9 @@
   }
   .max-w-72 {
     max-width: calc(var(--spacing) * 72);
+  }
+  .max-w-about-text {
+    max-width: var(--container-about-text);
   }
   .max-w-hero-md {
     max-width: var(--spacing-hero-md);
@@ -439,6 +446,12 @@
   }
   .border-brand-teal {
     border-color: var(--color-brand-teal);
+  }
+  .bg-black\/50 {
+    background-color: color-mix(in srgb, #000 50%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-black) 50%, transparent);
+    }
   }
   .bg-black\/60 {
     background-color: color-mix(in srgb, #000 60%, transparent);
@@ -819,6 +832,9 @@
     .lg\:mb-section-lg {
       margin-bottom: var(--spacing-section-lg);
     }
+    .lg\:h-about-hero-lg {
+      height: var(--spacing-about-hero-lg);
+    }
     .lg\:h-hero-lg {
       height: var(--spacing-hero-lg);
     }
@@ -935,6 +951,9 @@
 }
 .hero-bg {
   background-image: url("../assets/images/Bitmap.png");
+}
+.about-hero-bg {
+  background-image: url("../assets/images/about-hero.png");
 }
 .why-choose-bg {
   background-image: url("../assets/images/Bitmap (2).png");

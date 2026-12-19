@@ -13,7 +13,10 @@
   --text-collection: 182px;
   --leading-btn: 25px;
   --tracking-nav: 0.92px;
-
+  /* About Hero */
+  --container-about-text: 445px;
+  --spacing-about-hero-sm: 400px;
+  --spacing-about-hero-lg: 450px;
   /* Colors */
   --color-cream: #fefcf7;
   --color-dark-slate: #2c343e;
@@ -51,12 +54,21 @@
   --spacing-line-lg: 762px;
   --spacing-step-y: 50px;
   --spacing-step-x: 95px;
+  /* Our Commitment */
+  --spacing-commitment-gap: 125px;
+  --spacing-commitment-img-sm-h: 400px;
+  --spacing-commitment-img-md-w: 281px;
+  --spacing-commitment-img-md-h: 470px;
+  --spacing-commitment-img-lg-w: 445px;
+  --spacing-commitment-img-lg-h: 520px;
 }
 
 .hero-bg {
   background-image: url("../assets/images/Bitmap.png");
 }
-
+.about-hero-bg {
+  background-image: url("../assets/images/about-hero.png");
+}
 .why-choose-bg {
   background-image: url("../assets/images/Bitmap (2).png");
 }
