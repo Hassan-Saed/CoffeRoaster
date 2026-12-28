@@ -1,6 +1,5 @@
-@import "../../../tailwind/node_modules/tailwindcss";
-@source "../index.html";
-@source "../about.html";
+@import "../../../tailwind/node_modules/tailwindcss/index.css";
+@source "..";
 @theme {
   /* Typography */
   --font-nav: "Barlow";
@@ -76,4 +75,9 @@
 }
 .why-choose-bg {
   background-image: url("../assets/images/Bitmap (2).png");
+}
+/* Subscribe Page Styling */
+/* steps section */
+.steps-bg {
+  background-image: url("../assets/images/Subscribe_Background_steps_Section.png");
 }
